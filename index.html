@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laurent TCHAPOLA, réseaux, sécurité et web</title>
+<meta name="description" content="Portfolio de Laurent TCHAPOLA, étudiant en sécurité des systèmes et réseaux et développeur web au Bénin.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--card:#fff;color-scheme:light;--bg:#f3f6f8;--fg:#10222e;--soft:#4c6270;--line:#c5d3dc;--accent:#0b6e8a;--port:#1f9d63}
+@media(prefers-color-scheme:dark){:root{--card:#132733;color-scheme:dark;--bg:#0d1b24;--fg:#e6eff4;--soft:#9db3c0;--line:#28414f;--accent:#5cc4de;--port:#4cd694}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:1.1rem/1.6 'Source Sans 3',system-ui,sans-serif}
+main,header,footer{max-width:46rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.6rem,10vw,4.6rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.8rem;margin-bottom:1.5rem}
+h3{font-size:1.2rem}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{padding-top:4rem}
+header p{font-size:1.3rem;color:var(--soft);margin-top:1rem;max-width:34rem}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:1.5rem;font-weight:600}
+section{padding-top:4rem}
+/* Les projets sont reliés comme des machines sur un même câble */
+.bus{list-style:none;border-left:2px solid var(--line);margin-left:.4rem}
+.bus li{position:relative;padding:0 0 2rem 1.75rem}
+.bus li::before{content:"";position:absolute;left:-.45rem;top:.25rem;width:.8rem;height:.8rem;border-radius:2px;background:var(--port)}
+.bus small{display:block;color:var(--soft);font-size:.95rem}
+dl div{display:grid;grid-template-columns:11rem 1fr;gap:1rem;padding:.8rem 0;border-top:1px solid var(--line)}
+dt{font-weight:600}
+@media(max-width:34rem){dl div{grid-template-columns:1fr;gap:0}}
+footer{padding-top:4rem;padding-bottom:3rem}
+
+/* Embellissements */
+header{margin-top:1.5rem;padding:3rem 2rem;border-radius:1.25rem;background:linear-gradient(135deg,#0b3a53,#0b6e8a);color:#fff}
+header p{color:#d8eef5}
+nav a{color:#fff;text-decoration:none;border:1px solid #ffffff66;border-radius:2rem;padding:.35rem 1rem}
+nav a:hover{background:#fff;color:#0b3a53}
+header a:focus-visible{outline-color:#fff}
+.bus li h3,.bus li p{margin-bottom:.35rem}
+.bus small{display:inline-block;border:1px solid var(--line);border-radius:2rem;padding:.1rem .8rem}
+.bus li:hover::before{box-shadow:0 0 0 .35rem #1f9d6344}
+h2::after{content:"";display:block;width:3rem;height:.3rem;margin-top:.5rem;background:var(--port);border-radius:1rem}
+@media(max-width:49rem){header{margin:.75rem .75rem 0}}
+
+/* Cartes et finitions */
+.bus li{margin-bottom:1rem;padding:0 0 0 1.75rem}
+.bus li>h3,.bus li>p,.bus li>small{position:relative}
+.carte{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.25rem;transition:transform .2s,border-color .2s}
+.carte:hover{transform:translateX(.35rem);border-color:var(--accent)}
+.bus li::before{top:1.55rem}
+dl{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:.25rem 1.25rem}
+dl div:first-child{border-top:0}
+dt{color:var(--accent)}
+.initiales{display:grid;place-items:center;width:4.5rem;height:4.5rem;margin-bottom:1.25rem;border-radius:50%;background:#fff;color:#0b3a53;font:800 1.6rem 'Bricolage Grotesque',sans-serif;box-shadow:0 0 0 .4rem #4cd69466}
+header{background-image:radial-gradient(#ffffff26 1px,transparent 1.5px),linear-gradient(135deg,#0b3a53,#0b6e8a);background-size:22px 22px,100% 100%}
+@media(prefers-reduced-motion:reduce){.carte{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="initiales" aria-hidden="true">LT</div>
+  <h1>Laurent TCHAPOLA</h1>
+  <p>Étudiant en sécurité des systèmes et réseaux, et développeur web freelance à Parakou, au Bénin.</p>
+  <nav><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Me contacter</a></nav>
+</header>
+<main>
+<section id="projets">
+  <h2>Projets</h2>
+  <ul class="bus">
+    <li><div class="carte"><h3>Le Ticket du Garde-Manger</h3><p>Application web de suivi du garde-manger, au style ticket de caisse, avec simulation de paiement mobile money.</p><small>React et Vite, en développement</small></div></li>
+    <li><div class="carte"><h3>Outils de gestion pour un fournisseur d’accès Internet</h3><p>Suivi des clients et des contrats, et suivi du matériel d’installation.</p><small>Web et Python</small></div></li>
+    <li><div class="carte"><h3>Architecture réseau sécurisée</h3><p>Maquette d’un réseau d’entreprise avec pare-feu, VLAN, DMZ et VPN.</p><small>Cisco Packet Tracer</small></div></li>
+    <li><div class="carte"><h3>Laboratoire Windows Server</h3><p>Mise en place d’un serveur et d’Active Directory en environnement virtuel.</p><small>VirtualBox et PowerShell</small></div></li>
+  </ul>
+</section>
+<section id="competences">
+  <h2>Compétences</h2>
+  <dl>
+    <div><dt>Réseaux</dt><dd>DNS, DHCP, SMTP, VLAN, installation Wi-Fi (MikroTik)</dd></div>
+    <div><dt>Sécurité</dt><dd>Sécurité réseau, cryptographie, audits de sécurité, tests d’intrusion</dd></div>
+    <div><dt>Systèmes</dt><dd>Linux (Ubuntu Server, Kali), Windows Server, VirtualBox</dd></div>
+    <div><dt>Développement</dt><dd>Python, PHP, C/C++, React, applications mobiles avec Android Studio</dd></div>
+    <div><dt>Gestion de projet</dt><dd>Rédaction de projets informatiques</dd></div>
+    <div><dt>Entraînement sécurité</dt><dd>TryHackMe, Hack The Box</dd></div>
+  </dl>
+</section>
+<section id="parcours">
+  <h2>Parcours</h2>
+  <dl>
+    <div><dt>Depuis 2026</dt><dd>3e année en Sécurité des Systèmes et Réseaux Informatiques, Institut Universitaire Les Cours Sonou, Parakou</dd></div>
+    <div><dt>Août à nov. 2026</dt><dd>Stage chez ADNet : installations Internet standard et zones Wi-Fi</dd></div>
+    <div><dt>Freelance</dt><dd>LTTNumérique : sites vitrines, boutiques en ligne et sites sur mesure</dd></div>
+  </dl>
+</section>
+</main>
+<footer id="contact">
+  <h2>Me contacter</h2>
+  <p>Un site à créer ou une opportunité de stage ? Contacte-moi.</p>
+  <p>WhatsApp : <a href="https://wa.me/2290147756679">+229 01 47 75 66 79</a><br>
+  E-mail : <a href="mailto:laurentkouti4@gmail.com">laurentkouti4@gmail.com</a><br>
+  GitHub : <a href="https://github.com/promax349">promax349</a></p>
+</footer>
+</body>
+</html>
